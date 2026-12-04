@@ -136,7 +136,8 @@ waiver, the first WARNs. `--quick` (the checker at 1440 and 390, the layout chec
 In Claude Code the skill's own frontmatter adds the gate as a Stop hook once the skill is invoked. The
 command is one POSIX `sh` line (Git Bash on Windows, `sh` on macOS and Linux) that runs the first
 `gate.mjs` it finds, in this order: `$CLAUDE_SKILL_DIR/scripts/`, `$CLAUDE_PLUGIN_ROOT/scripts/` and
-`$CLAUDE_PLUGIN_ROOT/skills/taste-skill/scripts/` (a plugin install), each only when the variable is
+`$CLAUDE_PLUGIN_ROOT/skills/taste-skill/scripts/` or `$CLAUDE_PLUGIN_ROOT/skills/design-taste-frontend/scripts/`
+(a plugin install; the Claude marketplace plugin uses the second), each only when the variable is
 set; then the install folders by name, `$CLAUDE_PROJECT_DIR/.claude/skills/design-taste-frontend/`,
 `$CLAUDE_PROJECT_DIR/.agents/skills/design-taste-frontend/`, `~/.claude/skills/design-taste-frontend/`
 and `~/.agents/skills/design-taste-frontend/` (`npx skills`, `install.sh`). When it finds none, the stop
